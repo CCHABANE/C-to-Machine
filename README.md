@@ -1,6 +1,6 @@
 # C-to-Machine
 # Under the Hood: C Source to Intel 8086 Machine Level
-
+A practical reference illustrating how C works under the hood, from source code down to machine level.
 > [!NOTE]
 > This repository documents how high-level C constructs map down to Assembly, machine code, binary, and actual hardware execution on the **Intel 8086 (16-bit)** architecture.
 
